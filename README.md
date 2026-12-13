@@ -182,8 +182,7 @@ resources/
     ├── hop-thu/               danh-sach, chi-tiet
     ├── cong-sinh-vien/        bang-diem
     ├── bao-cao/               phieu-diem, bang-diem-lop
-    ├── ho-so/                 chinh-sua
-    └── trang-chao.blade.php
+    └── ho-so/                 chinh-sua
 routes/web.php                 toàn bộ route (không tách api)
 vite.config.js                 Tailwind 4 + font Bunny
 PHAN_CHIA_SPRINT.md            kế hoạch sprint

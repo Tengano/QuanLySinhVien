@@ -18,12 +18,12 @@
 
     <nav class="flex flex-wrap gap-1 px-3 pb-4 lg:flex-col">
         <a href="{{ route('dashboard') }}" class="{{ $link }} {{ request()->routeIs('dashboard') ? $active : $normal }}">
-            <span>▦</span> Bảng điều khiển
+            Bảng điều khiển
         </a>
 
         @if ($role === \App\Enums\VaiTro::ADMIN)
             <a href="{{ route('users.index') }}" class="{{ $link }} {{ request()->routeIs('users.*') ? $active : $normal }}">
-                <span>♟</span> Người dùng
+            Người dùng
             </a>
         @endif
 

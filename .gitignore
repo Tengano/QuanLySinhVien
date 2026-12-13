@@ -1,27 +1,60 @@
+# ===========================================================================
+# QuanLySinhVien - danh sách file/thư mục không đưa vào Git
+# ===========================================================================
+
+# --- Laravel: log & biến môi trường ---
 *.log
-.DS_Store
 .env
-.env.backup
-.env.production
+.env.*
+!.env.example
+/auth.json
+
+# --- Công cụ PHP: IDE helper, kiểm thử, code style ---
 .phpactor.json
 .phpunit.result.cache
-/.codex
-/.cursor/
-/.idea
-/.nova
 /.phpunit.cache
-/.vscode
-/.zed
-/auth.json
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+# --- Thư viện & tài nguyên build (Vite) ---
+/vendor
+/composer.phar
 /node_modules
 /public/build
-/public/fonts-manifest.dev.json
 /public/hot
 /public/storage
+/public/fonts-manifest.dev.json
+
+# --- Dữ liệu sinh ra khi chạy ứng dụng ---
+# storage/, database/ và bootstrap/cache/ đã có .gitignore riêng:
+#   storage/app/**          ảnh đại diện (avatars, students), file sao lưu .sql
+#   storage/framework/**    cache, session, view đã biên dịch
+#   storage/logs/**         log ứng dụng
+#   database/*.sqlite*      database SQLite cục bộ
+#   bootstrap/cache/*.php   cache cấu hình/route
 /storage/*.key
 /storage/pail
-/vendor
-_ide_helper.php
+
+# --- IDE / trình soạn thảo ---
+/.vscode
+/.idea
+/.nova
+/.fleet
+/.zed
+/.cursor/
+/.codex
+/.history
+*.iml
+*.swp
+*.swo
+*~
+
+# --- Hệ điều hành ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Môi trường local (Homestead) ---
 Homestead.json
 Homestead.yaml
-Thumbs.db
